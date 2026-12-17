@@ -1,12 +1,12 @@
 cmake_minimum_required(VERSION 3.10)
 
-project(wfcroot VERSION "0.9.8" )
+project(wfcroot VERSION "0.9.9" )
 
 set(BUILD_TESTING OFF)
 
 include(cmake/ci.cmake)
 
-wci_submodule(NAME wfc SUPERMODULE INTERNAL)
+wci_submodule(NAME wfc SUPERMODULE RECURSIVE)
 wci_submodule(NAME wfc_core )
 wci_submodule(NAME wfc_io )
 wci_submodule(NAME wfc_jsonrpc )
